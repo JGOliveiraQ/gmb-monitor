@@ -1,0 +1,25 @@
+{
+  "clients": [
+    {
+      "id": "conta-principal",
+      "name": "Conta Principal (Exemplo)",
+      "accountId": "accounts/SEU_ACCOUNT_ID",
+      "locationId": "",
+      "clientId": "SEU_CLIENT_ID.apps.googleusercontent.com",
+      "clientSecret": "SEU_CLIENT_SECRET",
+      "redirectUri": "http://localhost:3000/auth/callback",
+      "tokens": null,
+      "active": true,
+      "notes": "Conta usada para autenticar os demais clientes. Substitua pelos dados reais."
+    },
+    {
+      "id": "cliente-exemplo",
+      "name": "Cliente Exemplo",
+      "accountId": "accounts/SEU_ACCOUNT_ID",
+      "locationId": "accounts/SEU_ACCOUNT_ID/locations/SEU_LOCATION_ID",
+      "parentId": "conta-principal",
+      "active": true,
+      "notes": "Cliente de exemplo. Substitua pelos dados reais."
+    }
+  ]
+}

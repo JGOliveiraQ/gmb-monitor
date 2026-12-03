@@ -1,0 +1,25 @@
+{
+  "name": "gmb-monitor-backend",
+  "version": "1.0.0",
+  "description": "API do GMB Monitor: avaliações e posts do Google Business Profile.",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js"
+  },
+  "keywords": [
+    "google-business-profile",
+    "reviews",
+    "express"
+  ],
+  "author": "João Guilherme Oliveira",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "cors": "^2.8.6",
+    "dotenv": "^17.4.2",
+    "express": "^5.2.1",
+    "googleapis": "^171.4.0",
+    "multer": "^2.1.1"
+  }
+}

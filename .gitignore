@@ -1,0 +1,34 @@
+node_modules/
+.next/
+out/
+dist/
+build/
+
+# Credenciais
+.env
+*.env
+.env.local
+.env.production
+credentials.json
+service-account*.json
+
+# Configuração local de clientes (tokens OAuth)
+backend/clients.json
+clients.json
+
+# Posts agendados em runtime (podem conter conteúdo de clientes)
+backend/scheduled_posts.json
+scheduled_posts.json
+
+# Uploads gerados em runtime
+backend/uploads/*
+!backend/uploads/.gitkeep
+
+# Logs
+*.log
+npm-debug.log*
+
+# OS
+.DS_Store
+Thumbs.db
+
